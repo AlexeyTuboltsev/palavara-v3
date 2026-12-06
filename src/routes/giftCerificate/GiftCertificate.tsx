@@ -1,5 +1,7 @@
 import React, { FC } from 'react'
 import { TReadyAppState } from "../../types";
+import { ERoute } from "../../router";
+import { Link } from "../../components/Link";
 import { Section } from "../../components/Section";
 import styles from "../../components/Section.module.scss";
 
@@ -31,7 +33,7 @@ export const GiftCertificate: FC<{
       <p className={styles.italic}>Please note that Open Studio is not a guided class. It is a self-directed session.</p>
       <p>
         More information about Open Studio:{' '}
-        <a href="/open-studio">studio.palavara.com/open-studio</a>
+        <Link to={{ routeName: ERoute.OPEN_STUDIO }}>studio.palavara.com/open-studio</Link>
       </p>
 
       <h2>Certificate for Wheel Throwing Classes</h2>
@@ -41,7 +43,7 @@ export const GiftCertificate: FC<{
       </p>
       <p>
         More information about wheel-throwing classes:{' '}
-        <a href="/wheel-throwing">studio.palavara.com/wheel-throwing</a>
+        <Link to={{ routeName: ERoute.WHEEL_THROWING }}>studio.palavara.com/wheel-throwing</Link>
       </p>
 
       <p><strong>All gift certificates are valid for one year from the date of purchase.</strong></p>

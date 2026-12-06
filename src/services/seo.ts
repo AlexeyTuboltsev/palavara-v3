@@ -36,7 +36,7 @@ export const pageMeta: Record<ERoute, TPageMeta> = {
   },
   [ERoute.GIFT_CERTIFICATE]: {
     title: 'Pottery Gift Certificates in Berlin | Palavara',
-    description: 'Give the gift of pottery — certificates for wheel throwing, kids classes and more at Palavara Studio in Berlin.',
+    description: 'Give the gift of pottery in Berlin — Palavara Studio gift certificates for open studio sessions and wheel throwing classes, valid for one year.',
   },
   [ERoute.TEAM_EVENTS]: {
     title: 'Pottery Team Events in Berlin | Palavara Studio',
